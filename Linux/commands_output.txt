@@ -1,0 +1,10 @@
+echo "=== ls -la ~ ===" > Linux/commands_output.txt
+ls -la ~ >> Linux/commands_output.txt
+echo -e "\n=== ps aux | head -10 ===" >> Linux/commands_output.txt
+ps aux | head -10 >> Linux/commands_output.txt
+echo -e "\n=== df -h ===" >> Linux/commands_output.txt
+df -h >> Linux/commands_output.txt
+echo -e "\n=== free -h ===" >> Linux/commands_output.txt
+free -h >> Linux/commands_output.txt
+
+
