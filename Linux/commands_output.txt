@@ -1,0 +1,207 @@
+=== ls -la ~ ===
+total 27836
+-rw-r--r-- 1 thakursahab 197121   101720 Jun 28  2025 $R0FP6OC.jpg
+-rw-r--r-- 1 thakursahab 197121   129942 Jun 28  2025 $RAOW5SO.jpg
+-rw-r--r-- 1 thakursahab 197121   151057 Jun 28  2025 $RI1X9J8.jpg
+-rwxr-xr-x 1 thakursahab 197121     4555 Jun  5  2025 $RKMMCIU.exe*
+-rw-r--r-- 1 thakursahab 197121    69722 Jun 28  2025 $RVPHEP7.jpg
+-rw-r--r-- 1 thakursahab 197121   325739 Jun 28  2025 $RVPR79J.jpg
+-rw-r--r-- 1 thakursahab 197121     6579 Jun  4  2025 -1.14-windows.xml
+drwxr-xr-x 1 thakursahab 197121        0 Dec  4 10:47 ./
+drwxr-xr-x 1 thakursahab 197121        0 Jul 20  2025 ../
+drwxr-xr-x 1 thakursahab 197121        0 Dec  2 13:58 .VirtualBox/
+drwxr-xr-x 1 thakursahab 197121        0 Nov 30 11:45 .android/
+-rw-r--r-- 1 thakursahab 197121     3161 Nov 29 17:57 .bash_history
+drwxr-xr-x 1 thakursahab 197121        0 Oct 13 18:14 .cache/
+drwxr-xr-x 1 thakursahab 197121        0 Aug 27 14:20 .claude/
+-rw-r--r-- 1 thakursahab 197121      389 Aug 27 14:20 .claude.json
+drwxr-xr-x 1 thakursahab 197121        0 Sep 21 23:05 .copilot/
+-rw-r--r-- 1 thakursahab 197121       16 Aug 27 15:08 .emulator_console_auth_token
+drwxr-xr-x 1 thakursahab 197121        0 Dec  4 08:36 .gemini/
+drwxr-xr-x 1 thakursahab 197121        0 Nov 29 13:24 .git/
+-rw-r--r-- 1 thakursahab 197121       70 Nov 29 13:27 .gitconfig
+drwxr-xr-x 1 thakursahab 197121        0 Aug 27 15:55 .gradle/
+drwxr-xr-x 1 thakursahab 197121        0 Dec 15  2025 .idlerc/
+drwxr-xr-x 1 thakursahab 197121        0 Sep  5 13:55 .javacpp/
+-rw-r--r-- 1 thakursahab 197121      956 Nov 29 13:36 .viminfo
+drwxr-xr-x 1 thakursahab 197121        0 Jun  5  2025 .vscode/
+drwxr-xr-x 1 thakursahab 197121        0 May 17  2026 .vscode-shared/
+-rw-r--r-- 1 thakursahab 197121    10334 Aug  5 20:51 2026-08-05-15-21-35.081-VirtualBoxVM.exe-6716.log
+-rw-r--r-- 1 thakursahab 197121     3719 Aug  5 20:54 2026-08-05-15-24-57.069-VirtualBoxVM.exe-6436.log
+-rw-r--r-- 1 thakursahab 197121     3718 Aug  5 21:47 2026-08-05-16-17-26.028-VirtualBoxVM.exe-17960.log
+-rw-r--r-- 1 thakursahab 197121     3720 Aug  6 15:14 2026-08-06-09-44-23.070-VirtualBoxVM.exe-14632.log
+-rw-r--r-- 1 thakursahab 197121     3718 Aug  6 18:37 2026-08-06-13-07-17.035-VirtualBoxVM.exe-1272.log
+-rw-r--r-- 1 thakursahab 197121     3719 Aug  7 09:59 2026-08-07-04-29-55.077-VirtualBoxVM.exe-5136.log
+-rw-r--r-- 1 thakursahab 197121     3720 Aug  7 10:43 2026-08-07-05-13-42.089-VirtualBoxVM.exe-12692.log
+-rw-r--r-- 1 thakursahab 197121     3717 Aug  8 09:30 2026-08-08-04-00-33.092-VirtualBoxVM.exe-14180.log
+-rw-r--r-- 1 thakursahab 197121     3720 Aug  8 10:51 2026-08-08-05-21-44.092-VirtualBoxVM.exe-11764.log
+-rw-r--r-- 1 thakursahab 197121     3720 Aug  8 11:54 2026-08-08-06-24-33.091-VirtualBoxVM.exe-14972.log
+-rw-r--r-- 1 thakursahab 197121     3718 Aug 13 16:46 2026-08-13-11-16-36.056-VirtualBoxVM.exe-8284.log
+-rw-r--r-- 1 thakursahab 197121     3717 Aug 13 23:10 2026-08-13-17-40-38.072-VirtualBoxVM.exe-3224.log
+-rw-r--r-- 1 thakursahab 197121     3832 Aug 17 11:53 2026-08-17-06-23-10.079-VirtualBoxVM.exe-18424.log
+-rw-r--r-- 1 thakursahab 197121     3717 Aug 18 00:01 2026-08-17-18-31-31.073-VirtualBoxVM.exe-3200.log
+-rw-r--r-- 1 thakursahab 197121     3719 Aug 20 09:01 2026-08-20-03-31-26.021-VirtualBoxVM.exe-15156.log
+-rw-r--r-- 1 thakursahab 197121     3718 Aug 21 09:09 2026-08-21-03-39-09.082-VirtualBoxVM.exe-12920.log
+-rw-r--r-- 1 thakursahab 197121     3793 Aug 24 18:57 2026-08-24-13-27-07.060-VirtualBoxVM.exe-1392.log
+-rw-r--r-- 1 thakursahab 197121     3710 Aug 24 19:23 2026-08-24-13-53-14.073-VirtualBoxVM.exe-2548.log
+-rw-r--r-- 1 thakursahab 197121     3712 Aug 24 21:53 2026-08-24-16-23-19.050-VirtualBoxVM.exe-14884.log
+-rw-r--r-- 1 thakursahab 197121     3712 Aug 25 15:12 2026-08-25-09-42-21.076-VirtualBoxVM.exe-14432.log
+-rw-r--r-- 1 thakursahab 197121     3712 Aug 25 18:28 2026-08-25-12-58-06.044-VirtualBoxVM.exe-11108.log
+-rw-r--r-- 1 thakursahab 197121     3711 Aug 25 21:32 2026-08-25-16-02-03.063-VirtualBoxVM.exe-7588.log
+-rw-r--r-- 1 thakursahab 197121     3824 Aug 26 10:08 2026-08-26-04-38-45.085-VirtualBoxVM.exe-10420.log
+-rw-r--r-- 1 thakursahab 197121     3710 Aug 26 10:57 2026-08-26-05-27-31.047-VirtualBoxVM.exe-12832.log
+-rw-r--r-- 1 thakursahab 197121     3710 Aug 26 21:44 2026-08-26-16-14-30.037-VirtualBoxVM.exe-5300.log
+-rw-r--r-- 1 thakursahab 197121     3711 Sep  3 09:12 2026-09-03-03-42-26.066-VirtualBoxVM.exe-6044.log
+-rw-r--r-- 1 thakursahab 197121     3711 Sep  3 10:12 2026-09-03-04-42-48.081-VirtualBoxVM.exe-13544.log
+-rw-r--r-- 1 thakursahab 197121     3712 Sep  3 14:00 2026-09-03-08-30-38.022-VirtualBoxVM.exe-14320.log
+-rw-r--r-- 1 thakursahab 197121     3821 Sep  5 13:12 2026-09-05-07-42-00.052-VirtualBoxVM.exe-2612.log
+-rw-r--r-- 1 thakursahab 197121     3712 Sep  6 14:13 2026-09-06-08-43-59.013-VirtualBoxVM.exe-19648.log
+-rw-r--r-- 1 thakursahab 197121     3711 Sep  7 11:31 2026-09-07-06-01-58.093-VirtualBoxVM.exe-13328.log
+-rw-r--r-- 1 thakursahab 197121     3823 Sep  8 22:36 2026-09-08-17-06-51.077-VirtualBoxVM.exe-5184.log
+-rw-r--r-- 1 thakursahab 197121     3710 Sep 10 09:29 2026-09-10-03-59-32.075-VirtualBoxVM.exe-5344.log
+-rw-r--r-- 1 thakursahab 197121     3710 Sep 14 10:42 2026-09-14-05-12-31.071-VirtualBoxVM.exe-16584.log
+-rw-r--r-- 1 thakursahab 197121     3711 Sep 16 11:20 2026-09-16-05-50-59.044-VirtualBoxVM.exe-8864.log
+-rw-r--r-- 1 thakursahab 197121     3710 Sep 17 09:21 2026-09-17-03-51-15.062-VirtualBoxVM.exe-12524.log
+-rw-r--r-- 1 thakursahab 197121     3712 Sep 17 09:59 2026-09-17-04-29-14.070-VirtualBoxVM.exe-18164.log
+-rw-r--r-- 1 thakursahab 197121     3709 Sep 17 13:13 2026-09-17-07-43-52.000-VirtualBoxVM.exe-1888.log
+-rw-r--r-- 1 thakursahab 197121     3709 Sep 18 10:34 2026-09-18-05-04-00.017-VirtualBoxVM.exe-2556.log
+-rw-r--r-- 1 thakursahab 197121     3712 Sep 18 12:00 2026-09-18-06-30-55.000-VirtualBoxVM.exe-11780.log
+-rw-r--r-- 1 thakursahab 197121     3824 Sep 18 15:37 2026-09-18-10-07-40.074-VirtualBoxVM.exe-20196.log
+-rw-r--r-- 1 thakursahab 197121     3711 Sep 18 15:38 2026-09-18-10-08-15.065-VirtualBoxVM.exe-18076.log
+-rw-r--r-- 1 thakursahab 197121     3712 Sep 21 11:32 2026-09-21-06-02-24.048-VirtualBoxVM.exe-10948.log
+-rw-r--r-- 1 thakursahab 197121     3709 Sep 23 15:49 2026-09-23-10-19-24.021-VirtualBoxVM.exe-4256.log
+-rw-r--r-- 1 thakursahab 197121     3711 Sep 24 09:53 2026-09-24-04-23-30.030-VirtualBoxVM.exe-12740.log
+-rw-r--r-- 1 thakursahab 197121     3712 Sep 24 11:03 2026-09-24-05-33-36.074-VirtualBoxVM.exe-14276.log
+-rw-r--r-- 1 thakursahab 197121     3712 Sep 24 14:42 2026-09-24-09-12-21.079-VirtualBoxVM.exe-15484.log
+-rw-r--r-- 1 thakursahab 197121     3717 Sep 29 20:57 2026-09-29-15-27-39.067-VirtualBoxVM.exe-7936.log
+-rw-r--r-- 1 thakursahab 197121     3711 Sep 30 15:49 2026-09-30-10-19-48.099-VirtualBoxVM.exe-15016.log
+-rw-r--r-- 1 thakursahab 197121     3711 Oct  1 10:08 2026-10-01-04-38-27.011-VirtualBoxVM.exe-10120.log
+-rw-r--r-- 1 thakursahab 197121     3823 Oct  3 00:03 2026-10-02-18-33-16.043-VirtualBoxVM.exe-13080.log
+-rw-r--r-- 1 thakursahab 197121     3712 Oct  3 01:00 2026-10-02-19-30-59.067-VirtualBoxVM.exe-10760.log
+-rw-r--r-- 1 thakursahab 197121     3711 Oct  3 22:06 2026-10-03-16-36-06.000-VirtualBoxVM.exe-9784.log
+-rw-r--r-- 1 thakursahab 197121     3709 Oct  3 23:31 2026-10-03-18-01-07.041-VirtualBoxVM.exe-9328.log
+-rw-r--r-- 1 thakursahab 197121     3823 Oct  6 14:35 2026-10-06-09-05-35.008-VirtualBoxVM.exe-14576.log
+-rw-r--r-- 1 thakursahab 197121     3820 Oct  6 15:44 2026-10-06-10-14-51.033-VirtualBoxVM.exe-14088.log
+-rw-r--r-- 1 thakursahab 197121     3711 Oct  7 10:55 2026-10-07-05-25-34.062-VirtualBoxVM.exe-7136.log
+-rw-r--r-- 1 thakursahab 197121     3710 Oct  7 14:25 2026-10-07-08-55-18.080-VirtualBoxVM.exe-16352.log
+-rw-r--r-- 1 thakursahab 197121     3712 Oct  7 15:48 2026-10-07-10-18-41.088-VirtualBoxVM.exe-11792.log
+-rw-r--r-- 1 thakursahab 197121     3708 Oct  7 17:44 2026-10-07-12-14-28.033-VirtualBoxVM.exe-2804.log
+-rw-r--r-- 1 thakursahab 197121     3851 Oct  7 19:10 2026-10-07-13-40-58.012-VirtualBoxVM.exe-9540.log
+-rw-r--r-- 1 thakursahab 197121     3710 Oct  8 14:46 2026-10-08-09-16-57.042-VirtualBoxVM.exe-11620.log
+-rw-r--r-- 1 thakursahab 197121     3709 Oct  8 16:03 2026-10-08-10-33-53.007-VirtualBoxVM.exe-5428.log
+-rw-r--r-- 1 thakursahab 197121     3824 Oct  8 19:42 2026-10-08-14-12-33.083-VirtualBoxVM.exe-18896.log
+-rw-r--r-- 1 thakursahab 197121    10719 Oct  8 19:57 2026-10-08-14-20-01.043-VirtualBoxVM.exe-10556.log
+-rw-r--r-- 1 thakursahab 197121    10588 Oct  8 20:35 2026-10-08-15-05-43.011-VirtualBoxVM.exe-15564.log
+-rw-r--r-- 1 thakursahab 197121     3802 Oct  8 22:20 2026-10-08-16-50-42.014-VirtualBoxVM.exe-13540.log
+-rw-r--r-- 1 thakursahab 197121     3720 Oct  8 22:29 2026-10-08-16-59-48.026-VirtualBoxVM.exe-11344.log
+-rw-r--r-- 1 thakursahab 197121     3717 Oct  9 11:00 2026-10-09-05-30-49.037-VirtualBoxVM.exe-7684.log
+-rw-r--r-- 1 thakursahab 197121     3832 Oct  9 11:13 2026-10-09-05-43-52.020-VirtualBoxVM.exe-12836.log
+-rw-r--r-- 1 thakursahab 197121     3719 Oct  9 21:47 2026-10-09-16-17-34.006-VirtualBoxVM.exe-11672.log
+-rw-r--r-- 1 thakursahab 197121     3719 Oct  9 23:46 2026-10-09-18-16-13.082-VirtualBoxVM.exe-13912.log
+-rw-r--r-- 1 thakursahab 197121     3720 Oct 14 19:04 2026-10-14-13-34-11.065-VirtualBoxVM.exe-14652.log
+-rw-r--r-- 1 thakursahab 197121     3720 Oct 14 23:33 2026-10-14-18-03-08.052-VirtualBoxVM.exe-15104.log
+-rw-r--r-- 1 thakursahab 197121     3720 Oct 15 11:38 2026-10-15-06-08-28.050-VirtualBoxVM.exe-21128.log
+-rw-r--r-- 1 thakursahab 197121     3720 Oct 22 13:20 2026-10-22-07-50-39.062-VirtualBoxVM.exe-31292.log
+-rw-r--r-- 1 thakursahab 197121     3718 Oct 25 14:42 2026-10-25-09-12-20.029-VirtualBoxVM.exe-2864.log
+-rw-r--r-- 1 thakursahab 197121     3719 Oct 25 15:32 2026-10-25-10-02-11.049-VirtualBoxVM.exe-13568.log
+-rw-r--r-- 1 thakursahab 197121     3719 Oct 26 10:41 2026-10-26-05-11-21.087-VirtualBoxVM.exe-17788.log
+-rw-r--r-- 1 thakursahab 197121     3719 Oct 27 00:17 2026-10-26-18-47-43.099-VirtualBoxVM.exe-7900.log
+-rw-r--r-- 1 thakursahab 197121     3720 Oct 27 18:38 2026-10-27-13-08-49.030-VirtualBoxVM.exe-11456.log
+-rw-r--r-- 1 thakursahab 197121     3717 Oct 27 18:52 2026-10-27-13-22-18.097-VirtualBoxVM.exe-2788.log
+-rw-r--r-- 1 thakursahab 197121     3719 Oct 27 19:12 2026-10-27-13-42-55.038-VirtualBoxVM.exe-8236.log
+-rw-r--r-- 1 thakursahab 197121     3719 Oct 27 19:17 2026-10-27-13-47-42.079-VirtualBoxVM.exe-9576.log
+-rw-r--r-- 1 thakursahab 197121     3718 Oct 27 19:31 2026-10-27-14-01-25.008-VirtualBoxVM.exe-9304.log
+-rw-r--r-- 1 thakursahab 197121     3719 Oct 27 22:29 2026-10-27-16-59-17.089-VirtualBoxVM.exe-10180.log
+-rw-r--r-- 1 thakursahab 197121     3720 Oct 27 23:36 2026-10-27-18-06-07.026-VirtualBoxVM.exe-13236.log
+-rw-r--r-- 1 thakursahab 197121     3715 Nov  3 19:23 2026-11-03-13-53-08.068-VirtualBoxVM.exe-15748.log
+-rw-r--r-- 1 thakursahab 197121     3716 Nov  4 01:03 2026-11-03-19-33-33.090-VirtualBoxVM.exe-17912.log
+-rw-r--r-- 1 thakursahab 197121     3712 Nov  4 23:19 2026-11-04-17-49-05.021-VirtualBoxVM.exe-3296.log
+-rw-r--r-- 1 thakursahab 197121     3713 Nov  4 23:40 2026-11-04-18-10-46.043-VirtualBoxVM.exe-5416.log
+-rw-r--r-- 1 thakursahab 197121     3715 Nov  5 10:13 2026-11-05-04-43-28.049-VirtualBoxVM.exe-6984.log
+-rw-r--r-- 1 thakursahab 197121     3715 Nov  5 20:01 2026-11-05-14-31-18.082-VirtualBoxVM.exe-16424.log
+-rw-r--r-- 1 thakursahab 197121     3720 Nov  5 20:05 2026-11-05-14-35-10.034-VirtualBoxVM.exe-14808.log
+-rw-r--r-- 1 thakursahab 197121     3719 Nov  5 21:09 2026-11-05-15-39-06.005-VirtualBoxVM.exe-6056.log
+-rw-r--r-- 1 thakursahab 197121     3714 Nov  5 21:59 2026-11-05-16-29-49.075-VirtualBoxVM.exe-16672.log
+-rw-r--r-- 1 thakursahab 197121     3716 Nov  5 22:11 2026-11-05-16-41-24.021-VirtualBoxVM.exe-10584.log
+-rw-r--r-- 1 thakursahab 197121     3715 Nov  5 22:45 2026-11-05-17-15-33.016-VirtualBoxVM.exe-6020.log
+-rw-r--r-- 1 thakursahab 197121     3714 Nov  7 10:36 2026-11-07-05-06-39.051-VirtualBoxVM.exe-10948.log
+-rw-r--r-- 1 thakursahab 197121     3716 Nov  7 12:13 2026-11-07-06-43-10.021-VirtualBoxVM.exe-10076.log
+-rw-r--r-- 1 thakursahab 197121     3716 Nov  7 19:48 2026-11-07-14-18-50.058-VirtualBoxVM.exe-20240.log
+-rw-r--r-- 1 thakursahab 197121     3887 Nov  8 00:16 2026-11-07-18-46-23.048-VirtualBoxVM.exe-6900.log
+-rw-r--r-- 1 thakursahab 197121     3716 Nov  8 20:13 2026-11-08-14-43-44.038-VirtualBoxVM.exe-10920.log
+-rw-r--r-- 1 thakursahab 197121     3715 Nov  8 20:34 2026-11-08-15-04-38.028-VirtualBoxVM.exe-6136.log
+-rw-r--r-- 1 thakursahab 197121     3719 Nov 10 20:23 2026-11-10-14-53-47.028-VirtualBoxVM.exe-8000.log
+-rw-r--r-- 1 thakursahab 197121     3712 Nov 15 12:39 2026-11-15-07-09-45.083-VirtualBoxVM.exe-3512.log
+-rw-r--r-- 1 thakursahab 197121     3715 Nov 16 10:07 2026-11-16-04-37-12.066-VirtualBoxVM.exe-7036.log
+-rw-r--r-- 1 thakursahab 197121     3885 Nov 17 00:28 2026-11-16-18-58-02.016-VirtualBoxVM.exe-1788.log
+-rw-r--r-- 1 thakursahab 197121     3718 Nov 19 17:45 2026-11-19-12-15-09.069-VirtualBoxVM.exe-3612.log
+-rw-r--r-- 1 thakursahab 197121     3719 Nov 26 09:37 2026-11-26-04-07-58.013-VirtualBoxVM.exe-6508.log
+-rw-r--r-- 1 thakursahab 197121     3718 Nov 26 20:24 2026-11-26-14-54-55.017-VirtualBoxVM.exe-19336.log
+-rw-r--r-- 1 thakursahab 197121     3717 Nov 26 21:14 2026-11-26-15-44-33.083-VirtualBoxVM.exe-2960.log
+-rw-r--r-- 1 thakursahab 197121     3720 Nov 26 21:59 2026-11-26-16-29-28.044-VirtualBoxVM.exe-16788.log
+-rw-r--r-- 1 thakursahab 197121     3719 Nov 27 22:08 2026-11-27-16-38-12.098-VirtualBoxVM.exe-4112.log
+-rw-r--r-- 1 thakursahab 197121     3718 Nov 28 11:03 2026-11-28-05-33-27.047-VirtualBoxVM.exe-9760.log
+-rw-r--r-- 1 thakursahab 197121     3719 Nov 28 19:45 2026-11-28-14-15-06.074-VirtualBoxVM.exe-10864.log
+-rw-r--r-- 1 thakursahab 197121     3718 Nov 29 00:05 2026-11-28-18-35-48.058-VirtualBoxVM.exe-8088.log
+-rw-r--r-- 1 thakursahab 197121     3714 Dec  2 13:58 2026-12-02-08-28-19.074-VirtualBoxVM.exe-18156.log
+-rw-r--r-- 1 thakursahab 197121     3718 Dec  2 14:14 2026-12-02-08-44-48.014-VirtualBoxVM.exe-8548.log
+drwxr-xr-x 1 thakursahab 197121        0 Aug 12 12:31 AndroidStudioProjects/
+drwxr-xr-x 1 thakursahab 197121        0 Jun  4  2025 AppData/
+lrwxrwxrwx 1 thakursahab 197121       36 Jun  4  2025 Application Data -> /c/Users/thakursahab/AppData/Roaming/
+drwxr-xr-x 1 thakursahab 197121        0 Jun  4  2025 Contacts/
+lrwxrwxrwx 1 thakursahab 197121       64 Jun  4  2025 Cookies -> /c/Users/thakursahab/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 thakursahab 197121        0 Nov 15 15:47 CrossDevice/
+drwxr-xr-x 1 thakursahab 197121        0 Dec  4 08:36 Desktop/
+drwxr-xr-x 1 thakursahab 197121        0 Dec  4 10:54 DeveloperPortfolio/
+drwxr-xr-x 1 thakursahab 197121        0 Oct 22 10:26 Documents/
+drwxr-xr-x 1 thakursahab 197121        0 Dec  4 10:11 Downloads/
+drwxr-xr-x 1 thakursahab 197121        0 Jun  4  2025 Favorites/
+drwxr-xr-x 1 thakursahab 197121        0 Jun  4  2025 Links/
+lrwxrwxrwx 1 thakursahab 197121       34 Jun  4  2025 Local Settings -> /c/Users/thakursahab/AppData/Local/
+drwxr-xr-x 1 thakursahab 197121        0 Dec 24  2025 Music/
+lrwxrwxrwx 1 thakursahab 197121       30 Jun  4  2025 My Documents -> /c/Users/thakursahab/Documents/
+-rw-r--r-- 1 thakursahab 197121 21495808 Dec  3 09:36 NTUSER.DAT
+-rw-r--r-- 1 thakursahab 197121    73728 Jul 17 11:45 NTUSER.DAT{1aa8c49e-7f97-11ef-ad3a-e4c76740f63c}.TM.blf
+-rw-r--r-- 1 thakursahab 197121     4096 Dec  3 00:22 NTUSER.DAT{1aa8c49e-7f97-11ef-ad3a-e4c76740f63c}.TM.blf.cnpf
+-rw-r--r-- 1 thakursahab 197121   561152 Jul 17 11:45 NTUSER.DAT{1aa8c49e-7f97-11ef-ad3a-e4c76740f63c}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 thakursahab 197121     4096 Dec  3 00:22 NTUSER.DAT{1aa8c49e-7f97-11ef-ad3a-e4c76740f63c}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 thakursahab 197121   561152 Jul 17 11:45 NTUSER.DAT{1aa8c49e-7f97-11ef-ad3a-e4c76740f63c}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 thakursahab 197121     4096 Dec  3 00:22 NTUSER.DAT{1aa8c49e-7f97-11ef-ad3a-e4c76740f63c}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 thakursahab 197121       72 Jun  4  2025 NetHood -> /c/Users/thakursahab/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 thakursahab 197121        0 Aug 12 12:07 OneDrive/
+drwxr-xr-x 1 thakursahab 197121        0 Nov 20 08:51 Pictures/
+drwxr-xr-x 1 thakursahab 197121        0 Nov 19 19:37 Postman/
+lrwxrwxrwx 1 thakursahab 197121       72 Jun  4  2025 PrintHood -> /c/Users/thakursahab/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+-rw-r--r-- 1 thakursahab 197121    18684 Dec  4 09:10 Quiz Time.py
+lrwxrwxrwx 1 thakursahab 197121       61 Jun  4  2025 Recent -> /c/Users/thakursahab/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 thakursahab 197121        0 Jun  4  2025 Saved Games/
+drwxr-xr-x 1 thakursahab 197121        0 Jun  7  2025 Searches/
+lrwxrwxrwx 1 thakursahab 197121       61 Jun  4  2025 SendTo -> /c/Users/thakursahab/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 thakursahab 197121       65 Jun  4  2025 Start Menu -> /c/Users/thakursahab/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 thakursahab 197121       64 Jun  4  2025 Templates -> /c/Users/thakursahab/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 thakursahab 197121        0 Oct 24 14:47 Videos/
+drwxr-xr-x 1 thakursahab 197121        0 Nov  3 18:25 VirtualBox VMs/
+-rw-r--r-- 1 thakursahab 197121   210515 Sep 10 19:05 battery-report.html
+drwxr-xr-x 1 thakursahab 197121        0 Nov 29 16:28 cse103-lab-LAB3/
+drwxr-xr-x 1 thakursahab 197121        0 Nov 29 16:59 developer-portfolio/
+drwxr-xr-x 1 thakursahab 197121        0 Jun 16  2025 downloadtemp/
+drwxr-xr-x 1 thakursahab 197121        0 Dec 16  2025 hf.exe/
+-rw-r--r-- 1 thakursahab 197121    18684 Dec  4 09:10 import json.py
+-rw-r--r-- 1 thakursahab 197121    66150 Nov 29 13:22 my_resume_v1.pdf
+-rw-r--r-- 1 thakursahab 197121  2621440 Jun  4  2025 ntuser.dat.LOG1
+-rw-r--r-- 1 thakursahab 197121  1114112 Jun  4  2025 ntuser.dat.LOG2
+-rw-r--r-- 1 thakursahab 197121       20 Jun  4  2025 ntuser.ini
+
+=== ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      977     818     976      24848  pty0      197612 14:06:25 /usr/bin/bash
+      817       1     817       1676  ?         197612 10:46:49 /usr/bin/mintty
+      818     817     818       4084  pty0      197612 10:46:49 /usr/bin/bash
+      976     818     976       7816  pty0      197612 14:06:25 /usr/bin/ps
+
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  281G  259G   23G  93% /
+G:                    196G   69G  128G  35% /g
+
+=== free -h ===
